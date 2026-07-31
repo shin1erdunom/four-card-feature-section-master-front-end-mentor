@@ -1,0 +1,91 @@
+body{
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  background-color: hsl(0, 0%, 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: .875rem;
+  padding: 2.5rem 0;
+  color:hsl(212, 6%, 44%);
+}
+.page{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem 2rem 3.75rem;
+  width: 100%;
+  max-width: 375px;
+}
+header{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 3.75rem;
+}
+h1{
+  font-weight: 200;
+}
+strong{
+  font-weight: 600;
+  color: hsl(234, 12%, 34%);
+  display: block;
+}
+h2{
+  font-weight: 600;
+  color: hsl(234, 12%, 34%);
+}
+header p{
+  padding-left: 10px;
+  line-height: 1.5rem;
+}
+.cards{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2.5rem;
+}
+.card1{
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 0.25rem;
+  box-shadow:0 10px 25px hsl(212, 6%, 44%);
+  overflow:hidden;
+  position:relative;
+  border-top: 4px solid hsl(0, 78%, 62%);
+}
+.card2{
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 0.25rem;
+  box-shadow:0 10px 25px hsl(212, 6%, 44%);
+  overflow:hidden;
+  position:relative;
+  border-top: 4px solid hsl(34, 97%, 64%);
+}
+.card3{
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 0.25rem;
+  box-shadow:0 10px 25px hsl(212, 6%, 44%);
+  overflow:hidden;
+  position:relative;
+  border-top: 4px solid hsl(212, 86%, 64%);
+}
+.card0{
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 0.25rem;
+  box-shadow:0 10px 25px hsl(212, 6%, 44%);
+  overflow:hidden;
+  position:relative;
+  border-top: 4px solid hsl(180, 62%, 55%);
+}
+
+.img{
+  text-align: right;
+}
